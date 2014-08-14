@@ -5,6 +5,7 @@
 
 **Lab Components**
 
+* HIVE
 * Indexing Framework
 * Jena triple-store
 * iDrop Web
