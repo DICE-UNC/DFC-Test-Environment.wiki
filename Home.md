@@ -7,7 +7,7 @@
 
 * HIVE
 * Indexing Framework
-* Jena triple-store
+* Jena triple-store - [info](https://github.com/DICE-UNC/DFC-Test-Environment/wiki/Jena-Triple-Store)
 * iDrop Web
 * iRODS REST
 
