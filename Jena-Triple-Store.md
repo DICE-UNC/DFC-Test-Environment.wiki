@@ -5,3 +5,9 @@ Hive indexer project is [GitHub](https://github.com/DICE-UNC/jargon-indexing-ext
 HIVE is configured to use a mysql database:
 
 * database name irodshive
+
+
+
+Links
+
+* mysql commands - [docs](http://dev.mysql.com/doc/refman/5.6/en/mysql-commands.html)
