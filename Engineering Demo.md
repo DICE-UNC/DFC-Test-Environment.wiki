@@ -10,6 +10,7 @@
 
 * Snake Robot?
 * Something engineer'y
+* Quick mention of CIBER-U?
 
 ## Software Dependencies
 
