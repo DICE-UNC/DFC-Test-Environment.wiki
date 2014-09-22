@@ -47,6 +47,7 @@
 * Web browser
 * Self-signed certificate for https://aig-data-dev.cci.drexel.edu accepted and saved
 * Test RodsWiki pages bookmarked, logged into
+* CDR webpage bookmark, logged into as administrator
 * Curator's Workbench Installed
 * Remote drive mounted via. samba share
 * iDrop desktop setup to synchronize a local folder to the design repo irods collection
