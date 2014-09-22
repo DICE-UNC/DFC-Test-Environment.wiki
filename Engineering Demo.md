@@ -46,7 +46,8 @@
 
 * Web browser
 * Self-signed certificate for https://aig-data-dev.cci.drexel.edu accepted and saved
-* Test RodsWiki pages bookmarked, logged into
+* Local hostname alias for demo rodswiki server
+* Demo RodsWiki pages bookmarked, logged into
 * CDR webpage bookmark, logged into as administrator
 * Curator's Workbench Installed
 * Remote drive mounted via. samba share
