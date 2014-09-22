@@ -8,44 +8,62 @@
 
 ## Dataset
 
-* Snake Robot?
-* Something engineer'y
-* Quick mention of CIBER-U?
+* 20 file subset of "national design repository" engineering artifacts
 
-## Software Dependencies
+## SERVERS and SETUP
 
-### Server
+### DFC test grid
 
-* iRODS 4.0
-* Polyglot Microservice
-* Polyglot Microservice AVU trigger
+* drexel account
+* home directory with dataset loaded into it
+* format registry indexer _not done_
+* polyglot microservice + trigger
+* format registry indexer already run on test dataset folder
 
-### Local
+### Test RodsWiki Server
 
-* iDrop folder sync client
-* Curator's Workbench
+* Home page/project page created
+* Test login created
+* Linked to DFC test irods grid
+* _not done_
 
-## Demo Script
+### Polyclone server
 
-### Setup
+* http://polyglot.cci.drexel.edu
+* _Done_
 
-* Local software requirements installed.
-* Snake Robot dataset in local folder sync'd to iRODS folder.
+### Format Registry Server
+
+* http://format-registry.cci.drexel.edu
+* Still undergoing server migration, server configuration needed, but no software changes
+
+### Digital Repository Server
+
+* https://aig-data-dev.cci.drexel.edu
+* _Done_
+
+### Demo Laptop ###
+
+* Web browser
+* Self-signed certificate for https://aig-data-dev.cci.drexel.edu accepted and saved
+* Test RodsWiki pages bookmarked, logged into
+* Curator's Workbench Installed
+* Remote drive mounted via. samba share
+* iDrop desktop setup to synchronize a local folder to the design repo irods collection
 
 ### Script
 
-* Take source files in work folder, run a simulation (or something?), save new result file.
-* File is synchronized to iRODS
-* File identification is invoked
-* Open MediaWiki, browse to collection, view simulation output.
-* Create new MediaWiki page, add brief description of results, link to file.
+* Open MediaWiki, browse to collection, browse files
+* Create new MediaWiki page, add brief description of dataset, link to file
 * View format registry entry for simulation output
-* Tag simulation output for conversion to "open" format
-* Polyglot invoked
-* Show link to conversion, show conversion results
+* Tag STEP file for conversion to STL (polyglot triggered in background, file identification triggered in background)
+* Show link to conversion, show conversion results, show format registry link for STL
+* Manually trigger iDROP synchronization if not already done in background
 * Open folder share to repository server, copy all files over there
 * Role change: Curator
 * Open Curator's workbench, browse to deposited files
-* Curate files (remove temp files, add metadata, do some automatic metadata extraction?)
-* Ingest bundle into CDR
+* Curate files (remove temp files, add collection level metadata, do some automatic metadata extraction from STEP file(s))
+* Save METS file
+* Browse to CDR, logged in as administrator, upload METS file to trigger ingest
+* Role Change: Consumer
 * Browse to CDR, show published entry
