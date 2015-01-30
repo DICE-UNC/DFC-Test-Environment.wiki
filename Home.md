@@ -1,7 +1,19 @@
 **Test Environment Notes**
 
-* testdfc1.renci.org zone = dfc1
-* testdfc2.renci.org zone = dfc2
+## DFC testbed
+
+* dfc-test-mysql[1-2].edc.renci.org
+* dfc-test-tomcat[1-2].edc.renci.org
+* dfc-test-irods[1-2].edc.renci.org
+* dfc-test-svcmix[1-2].edc.renci.org
+* dfc-test-esrch[1-2].edc.renci.org 
+
+
+## DE testbed
+* dfc-test-cas.edc.renci.org
+* dfc-test-de.edc.renci.org
+* dfc-test-condor.edc.renci.org
+* dfc-test-desrvc.edc.renci.org
 
 **Lab Components**
 
