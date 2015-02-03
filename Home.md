@@ -8,12 +8,13 @@
 * dfc-test-svcmix[1-2].edc.renci.org
 * dfc-test-esrch[1-2].edc.renci.org 
 
+java8
 
 ## DE testbed
-* dfc-test-cas.edc.renci.org
-* dfc-test-de.edc.renci.org
-* dfc-test-condor.edc.renci.org
-* dfc-test-desrvc.edc.renci.org
+* dfc-test-cas.edc.renci.org - apachehttp tomcat
+* dfc-test-de.edc.renci.org - apachehttp tomcat postgres
+* dfc-test-condor.edc.renci.org - condor
+* dfc-test-desrvc.edc.renci.org - amqp condor
 
 **Lab Components**
 
