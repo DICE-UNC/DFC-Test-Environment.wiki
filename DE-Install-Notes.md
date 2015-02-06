@@ -2,6 +2,8 @@ TODO:
 
 ### Install CAS
 
+* RENCI tweaks per Dennis at iPlant - https://github.com/dennisroberts71/renci-cas
+
 ### Install PostgreSQL
 
 ### Install Tomcat
