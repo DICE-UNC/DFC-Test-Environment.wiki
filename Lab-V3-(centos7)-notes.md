@@ -10,10 +10,15 @@
 
 * DE backend services
 
-
 ### dfc-test-vmlab3.edc.renci.org 172.25.8.98
 
+* Postgres de
+* Postgres metadata
+
 ### dfc-test-vmlab4.edc.renci.org 172.25.8.99 
+
+* Condor submission (?)
+* Elastic search
 
 ###  dfc-test-vmlab5.edc.renci.org 172.25.8.135
 
