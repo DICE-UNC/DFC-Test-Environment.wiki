@@ -39,4 +39,5 @@
 ## Install notes
 
 * ran bootstrap - mc
+* ran provision-services-host - mc
 
