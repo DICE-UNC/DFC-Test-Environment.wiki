@@ -4,3 +4,15 @@
 * dfc-test-vmlab3.edc.renci.org 172.25.8.98
 * dfc-test-vmlab4.edc.renci.org 172.25.8.99
 * dfc-test-vmlab5.edc.renci.org 172.25.8.135
+
+
+### For hosts entries
+
+```
+172.25.8.96 dfc-test-vmlab1.edc.renci.org 
+172.25.8.97 dfc-test-vmlab2.edc.renci.org 
+172.25.8.98 dfc-test-vmlab3.edc.renci.org
+172.25.8.99 dfc-test-vmlab4.edc.renci.org 
+172.25.8.135 dfc-test-vmlab5.edc.renci.org
+
+```
