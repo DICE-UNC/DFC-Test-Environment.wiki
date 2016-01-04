@@ -42,3 +42,4 @@
 * ran provision-services-host - mc
 * ran provision-java - mc
 * ran timezone - mc
+* installed condor (yum install condor) manuall on vm4
