@@ -42,4 +42,24 @@
 * ran provision-services-host - mc
 * ran provision-java - mc
 * ran timezone - mc
-* installed condor (yum install condor) manuall on vm4
+* installed condor (yum install condor) manuall on vm5
+* verify-PRE-DEPLOY run - mc (commented out verify-iptables to account for rules don added)
+
+
+needed manual step for proxy settings for data container.  For Centos7
+
+* /usr/lib/systemd/service
+* edit docker.service
+
+```
+[Service]
+Environment="HTTP_PROXY=http://gateway.ad.renci.org:8080/" "HTTPS_PROXY=http://gateway.ad.renci.org:8080/"
+ExecStart=/usr/bin/docker -d -H fd://
+
+
+```
+
+then > systemctl daemon-reload
+
+then > systemctl restart docker
+
