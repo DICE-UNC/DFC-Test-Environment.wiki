@@ -24,6 +24,8 @@
 
 * Condor services
 * AMQP
+* Postgres jex 
+* Postgres notifications
 
 ### For hosts entries
 
